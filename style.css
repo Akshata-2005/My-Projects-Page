@@ -1,0 +1,200 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.home-text {
+    text-align: center;
+    padding: 15px;
+    margin: 10px;
+}
+
+.home-head-style {
+    font-family: "Bree Serif";
+    color: #183b56;
+    font-size: 20px;
+}
+
+.home-para-style {
+    font-family: "Bree Serif";
+    color: #616e7c;
+    width: 90vw;
+    font-size: 10px;
+}
+
+.home-img-size {
+    height: 160px;
+    width: 230px;
+    margin: 15px;
+}
+
+.project-imges {
+    height: 100px;
+    width: 200px;
+}
+
+.back-button {
+    font-size: 10px;
+    height: 32px;
+    width: 50px;
+}
+
+.bg-container-adv-tech {
+    background-image: url(" https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/arvrbg.png");
+    height: 100vh;
+    background-size: cover;
+}
+
+.card-container-adv-tech {
+    background-color: #ffffff;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    padding: 15px;
+}
+
+.card-heading-advanced-tech {
+    font-size: 25px;
+    font-family: "Bree Serif";
+    color: #5752ab;
+    font-weight: 300;
+}
+
+.card-paragraph-adv-tech {
+    font-size: 12px;
+    font-family: "Roboto";
+    color: #323f4b;
+}
+
+.button-learn-more {
+    background-color: #ffffff;
+    font-size: 12px;
+    text-align: center;
+    border-color: #d7dfe9;
+    border-radius: 5px;
+    width: 90px;
+    height: 32px;
+    margin-right: 10px;
+}
+
+.background-top-content-diwali {
+    background-image: url("https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/diwali-bg.png");
+    height: 30vh;
+    background-size: cover;
+}
+
+.top-section-heading-diwali {
+    color: white;
+    font-family: "caveat";
+    font-size: 36px;
+    width: 200px;
+    padding: 27px;
+}
+
+.bottom-section-diwali {
+    background-color: #e6f6ff;
+    padding: 25px;
+    text-align: center;
+
+}
+
+.card-item-diwali {
+    background-color: #ffffff;
+    text-align: center;
+    width: 220px;
+    height: 150px;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.card-image-diwali {
+    height: 50px;
+    width: 45px;
+}
+
+.card-heading-diwali {
+    font-family: "Roboto";
+    font-size: 10px;
+    color: #616e7c;
+    font-weight: normal;
+}
+
+.card-price-diwali {
+    font-family: "Roboto";
+    font-size: 12px;
+    color: #323f4b;
+    font-weight: 500;
+}
+
+.bg-container-news {
+    background-image: url(" https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/newsbg.png");
+    height: 100vh;
+    background-size: cover;
+}
+
+.card-container-news {
+    background-color: #ffffff;
+    font-family: "Roboto";
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    padding: 20px;
+    height: 220px;
+}
+
+.news-of-day {
+    font-size: 10px;
+    color: #7b8794;
+}
+
+.card-heading-news {
+    font-size: 15px;
+    color: #343f4b;
+}
+
+.card-paragraph-news {
+    font-size: 10px;
+    color: #7b8794;
+}
+
+.button-style-news {
+    background-color: #323f4b;
+    color: #ffffff;
+    border-radius: 8px;
+    width: 90px;
+    height: 32px;
+    font-size: 10px;
+}
+
+.bg-image-meal {
+    background-image: url(" https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/foodbg.png");
+    background-size: cover;
+    height: 100vh;
+}
+
+.card-meal {
+    background-color: #f6c56e;
+    padding: 18px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.main-heading-meal {
+    color: #323f4b;
+    font-family: "Bree Serif";
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.para-meal {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.button-meal {
+    border-radius: 8px;
+    width: 90px;
+    height: 32px;
+    font-size: 10px;
+    font-family: "Roboto";
+    font-weight: 500;
+    background-color: #ffffff;
+}

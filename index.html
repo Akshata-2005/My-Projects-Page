@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="sectionHomePage">
+        <div class="home-text">
+            <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/software-developer-img.png" class="home-img-size" />
+            <h1 class="home-head-style">My Projects</h1>
+            <p class="home-para-style">These are a few of my Website projects that I have developed using <br />HTML, CC and Bootstrap</p>
+            <div class="d-flex flex-row justify-content-center">
+                <button class="btn" onclick="display('sectionAdvancedTechnology')"><img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/advanced-technologies-img.png" class="project-imges" /></button>
+                <button class="btn" onclick="display('sectionDiwaliPage')"><img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/diwali-img.png" class="project-imges" /></button>
+            </div>
+            <div class="d-flex flex-row justify-content-center">
+                <button class="btn" onclick="display('sectionMealPage')"><img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/food-img.png" class="project-imges" /></button>
+                <button class="btn" onclick="display('sectionNewsPage')"><img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/news-paper-img.png" class="project-imges" /></button>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionAdvancedTechnology">
+        <div class="bg-container-adv-tech d-flex flex-column justify-content-end">
+            <div>
+                <div class="card-container-adv-tech">
+                    <h1 class="card-heading-advanced-tech">Advanced Technologies</h1>
+                    <p class="card-paragraph-adv-tech">Machinery and equipment developed from the application of scientific knowledge.</p>
+                    <div class="d-flex flex-row justify-content-before">
+                        <button class="btn button-learn-more ">Learn more</button>
+                        <button class="btn btn-primary back-button" onclick="display('sectionHomePage')">Back</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionDiwaliPage">
+        <div class="background-top-content-diwali">
+            <h1 class="top-section-heading-diwali">Celebrate Diwali with your friends</h1>
+        </div>
+        <div class="bottom-section-diwali">
+            <div class=" d-flex flext-row justify-content-center">
+                <div class="card-item-diwali">
+                    <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/lamp-img.png" class="card-image-diwali" />
+                    <h1 class="card-heading-diwali">Diwali Air Balloon</h1>
+                    <p class="card-price-diwali">Rs 369</p>
+                </div>
+
+                <div class="card-item-diwali">
+                    <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/diya-img.png" class="card-image-diwali" />
+                    <h1 class="card-heading-diwali">Diwali-Lamp</h1>
+                    <p class="card-price-diwali">Rs 50</p>
+                </div>
+            </div>
+
+            <div class="d-flex flext-row justify-content-center">
+                <div class="card-item-diwali">
+                    <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/firework-img.png" class="card-image-diwali" />
+                    <h1 class="card-heading-diwali">Sparklers</h1>
+                    <p class="card-price-diwali">Rs 150</p>
+                </div>
+
+                <div class="card-item-diwali">
+                    <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/firecracker-img.png" class="card-image-diwali" />
+                    <h1 class="card-heading-diwali">Fire Cracker</h1>
+                    <p class="card-price-diwali">Rs 560</p>
+                </div>
+            </div>
+            <button class="btn btn-primary back-button" onclick="display('sectionHomePage')">Back</button>
+        </div>
+    </div>
+
+    <div id="sectionMealPage">
+        <div class="bg-image-meal d-flex flex-column justify-content-end">
+            <div class="card-meal ">
+                <h1 class="main-heading-meal">Happy Meals</h1>
+                <p class="para-meal">Discover the best foods over the 1,000 restaurants</p>
+                <button class="btn btn-light button-meal">Book Now</button>
+                <button class="btn btn-primary back-button" onclick="display('sectionHomePage')">Back</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionNewsPage">
+        <div class="bg-container-news d-flex flex-column justify-content-end">
+            <div class="card-container-news">
+                <p class="news-of-day">NEWS OF THE DAY</p>
+                <h1 class="card-heading-news">All educational institutions in Assam to reopen from November 2</h1>
+                <p class="card-paragraph-news">Uttar Pradesh's Gautam Buddh Nagar recorded 107 new Covid-19 cases
+                    on Saturday,purshing the district's infection tally to 15,803,official data
+                    showed.The number of active cases came down further to 1,384 from
+                    1,477 on Friday and 1,523 on Thursday,according to the data released by
+                    the UP Health Department for a 24-hour period</p>
+                <button class="button-style-news btn btn-secondary">Read more</button>
+                <button class="btn btn-primary back-button" onclick="display('sectionHomePage')">Back</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</body>
+
+</html>
